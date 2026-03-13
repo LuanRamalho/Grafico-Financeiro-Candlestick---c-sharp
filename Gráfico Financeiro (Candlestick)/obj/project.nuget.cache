@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Z4Bbug2pbMk=",
+  "success": true,
+  "projectFilePath": "E:\\Meus Documentos\\Programas Desenvolvidos\\C# - Prgramas Desenvolvidos\\Gráfico Financeiro (Candlestick)\\Gráfico Financeiro (Candlestick).csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Luan Ramalho\\.nuget\\packages\\oxyplot.core\\2.1.2\\oxyplot.core.2.1.2.nupkg.sha512",
+    "C:\\Users\\Luan Ramalho\\.nuget\\packages\\oxyplot.windowsforms\\2.1.2\\oxyplot.windowsforms.2.1.2.nupkg.sha512"
+  ],
+  "logs": []
+}
